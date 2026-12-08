@@ -1,0 +1,3 @@
+# QuickTrack
+
+An online store that sells weapons and missiles replicas. QuickTrack is a web application that allows users to browse, search, and purchase various replicas of weapons and missiles. The application provides a user-friendly interface for customers to explore the available products, view detailed descriptions, make secure transactions and maybe even some real bombs. Built with SveleKit, TailwindCSS and MySQL.
