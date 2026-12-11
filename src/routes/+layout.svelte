@@ -28,5 +28,3 @@
 </div>
 
 {@render children()}
-
-<btn class = "btn btn-accent" >Bomb</btn>
