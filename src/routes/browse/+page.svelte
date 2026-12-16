@@ -1,4 +1,5 @@
 <script>
+    import ProductCard from '#lib/ProductCard.svelte';
     let { data } = $props();
 </script>
 
@@ -9,15 +10,10 @@
 {#if data.products.length === 0}
     <p>Nothing available yet, Come back later!</p>
 {:else}
-<ul>
-    {#each data.products as product}
-        <li>{product.name}: ${product.price}</li>
-        {#if product.image}
-            <img src={product.image} alt={product.name} class="w-32" />
-        {:else}
-            <div class="w-32 h-32 bg-base-300 grid place-items-center">No image yet</div>
-        {/if}
-    {/each}
-</ul>
-    
+    <div class="grid gap-4">
+        {#each data.products as product}
+
+            <ProductCard {product} />
+        {/each}
+    </div> 
 {/if}

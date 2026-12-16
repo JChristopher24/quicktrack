@@ -17,11 +17,12 @@
         <li><a href="/contact">Contact</a></li>
       </ul>
     </div>
+
   </div>
   <div class="navbar-center">
     <a href="/" class="btn btn-ghost text-xl">
-		<img src="/1.png" class="h-10 w-10 rounded-full" alt="Logo" />
-	</a>
+      <img src="/1.png" class="h-10 w-10 rounded-full" alt="Logo" />
+     </a>
   </div>
   <div class="navbar-end">
   </div>
