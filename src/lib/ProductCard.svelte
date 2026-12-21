@@ -12,7 +12,11 @@
     </figure>
 
     <div>
-        <h2 class="text-lg font-semibold">{product.name}</h2>
+        <h2 class="text-lg font-semibold">
+            <a href="/product/{product.id}" class="link link-hover">
+                {product.name}
+            </a>
+        </h2>
         <p class="text-xl font-bold">${product.price}</p>
     </div>
 </div>

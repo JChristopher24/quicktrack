@@ -3,7 +3,9 @@
 @import '@fontsource/great-vibes';
 @import '@fontsource/damion';
 @import 'tailwindcss';
-@plugin "daisyui";
+ @plugin "daisyui" {
+   themes: false;
+ }
 
 @plugin "daisyui/theme" {
   name: "nord";
