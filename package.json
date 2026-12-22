@@ -24,7 +24,9 @@
 		"vite": "^8.3.8"
 	},
 	"dependencies": {
+		"@fontsource-variable/comfortaa": "5.3.1",
 		"@fontsource-variable/montserrat": "5.3.1",
+		"@fontsource-variable/pass-a38": "5.2.2",
 		"@fontsource/damion": "5.3.1",
 		"@fontsource/great-vibes": "5.3.1",
 		"@fontsource/pacifico": "5.3.1",

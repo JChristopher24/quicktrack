@@ -2,6 +2,8 @@
 @import '@fontsource/pacifico';
 @import '@fontsource/great-vibes';
 @import '@fontsource/damion';
+@import '@fontsource-variable/pass-a38';
+@import '@fontsource-variable/comfortaa';
 @import 'tailwindcss';
  @plugin "daisyui" {
    themes: false;
@@ -79,7 +81,7 @@
 
 @theme {
   --font-sans: 'MontserratVariable', sans-serif;
-  --font-sive: 'PacificoVariable', cursive;
+  --font-sive: 'Pass A38 Variable', sans-serif;
 }
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-sive); letter-spacing: 0.02em;
