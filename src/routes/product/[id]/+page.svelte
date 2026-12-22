@@ -5,7 +5,7 @@
 <div class="card bg-base-100 shadow-sm">
     <div class="card-body">
         {#if data.product.image}
-                <img src={data.product.image} alt={data.product.name} class="object-cover rounded-2xl" width="50%" />
+                <img src={data.product.image} alt={data.product.name} class="object-cover rounded-2xl"  width="50%"/>
             {:else}
                 <div class= " w-100 bg-base-300 grid place-items-center">No image yet</div>
         {/if}

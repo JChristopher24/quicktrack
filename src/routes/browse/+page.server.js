@@ -11,7 +11,16 @@ export async function load({ url }) {
         values.push('%' + q + '%');
     }
 
+    let category = url.searchParams.get('category');
+    let sort = url.searchParams.get('sort');
+
+    if (category) {
+        sql += ' AND `category_id` = ?';
+        values.push(category);
+    }
+
+    const [categories] = await db.query('SELECT * FROM `categories`')
     const [products] = await db.query(sql, values);
-    return { products, q };
+    return { products, categories, q, category, sort };
 }
 
